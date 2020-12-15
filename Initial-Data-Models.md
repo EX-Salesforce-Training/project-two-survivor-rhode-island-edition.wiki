@@ -1,0 +1,2 @@
+![](https://github.com/EX-Salesforce-Training/project-two-survivor-rhode-island-edition/blob/master/Images/Data_Model_Elias.jpg)
+![](https://github.com/EX-Salesforce-Training/project-two-survivor-rhode-island-edition/blob/master/Images/Data%20Model%20Class.png)
