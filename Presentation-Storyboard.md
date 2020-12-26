@@ -1,0 +1,1 @@
+![](https://github.com/EX-Salesforce-Training/project-two-survivor-rhode-island-edition/blob/master/Images/P2%20storyboard.png)
